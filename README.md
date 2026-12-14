@@ -5,7 +5,7 @@
 ### Never lose scene changes again.
 
 <p align="center">
-  <img src="unity-auto-save-banner.png" alt="Unity Auto Save Banner" width="100%">
+  <img src="/unity-auto-save-banner.png" alt="Unity Auto Save Banner" width="100%">
 </p>
 
 ![Unity](https://img.shields.io/badge/Unity-2021%2B-black?logo=unity)
@@ -35,7 +35,7 @@ Perfect for developers who:
 ## 🖼 Preview
 
 <p align="center">
-  <img src="https://your-image-url-here/settings-window.png" width="700">
+  <img src="/settings-window.png" width="700">
 </p>
 
 *Simple and clean auto-save settings window.*
